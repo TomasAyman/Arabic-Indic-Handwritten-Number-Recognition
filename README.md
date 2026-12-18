@@ -153,6 +153,14 @@ For multi-digit recognition, inspect segmentation and digit-ordering errors as w
 ## Author
 
 **Thomas Ayman**
+**غ**
+**Youssef Magdy**
+
+**youssef Saeed**
+
+** Abdlrhman Foly  **
+
+** Abdlrhman Ahmed  **
 
 ## Repository
 
