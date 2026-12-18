@@ -156,7 +156,7 @@ For multi-digit recognition, inspect segmentation and digit-ordering errors as w
 
 **Youssef Magdy**
 
-**youssef Saeed**
+**Youssef Saeed**
 
 **Abdlrhman Foly**
 
