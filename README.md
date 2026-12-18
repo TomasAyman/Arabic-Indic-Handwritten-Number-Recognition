@@ -158,9 +158,9 @@ For multi-digit recognition, inspect segmentation and digit-ordering errors as w
 
 **youssef Saeed**
 
-** Abdlrhman Foly  **
+**Abdlrhman Foly**
 
-** Abdlrhman Ahmed  **
+**Abdlrhman Ahmed**
 ## Repository
 
 [GitHub Repository](https://github.com/TomasAyman/Arabic-Indic-Handwritten-Number-Recognition)
