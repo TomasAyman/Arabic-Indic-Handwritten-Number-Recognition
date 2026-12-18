@@ -152,7 +152,15 @@ For multi-digit recognition, inspect segmentation and digit-ordering errors as w
 
 ## Author
 
+**Thomas Ayman**
 
+**Youssef Magdy**
+
+**youssef Saeed**
+
+** Abdlrhman Foly  **
+
+** Abdlrhman Ahmed  **
 ## Repository
 
 [GitHub Repository](https://github.com/TomasAyman/Arabic-Indic-Handwritten-Number-Recognition)
