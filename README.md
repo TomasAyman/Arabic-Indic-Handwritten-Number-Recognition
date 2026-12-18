@@ -62,7 +62,7 @@ The folders contain the project data, digit images, model artifacts, and result 
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.14 or newer
 - Jupyter Notebook or JupyterLab
 - PyTorch
 - torchvision
